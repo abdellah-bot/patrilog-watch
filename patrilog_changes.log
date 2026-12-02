@@ -1728,3 +1728,5 @@
 [2026-12-02 11:55:15] Watching 1 URL(s) every 60s. Ctrl+C to stop.
 [2026-12-02 12:00:15] Watching 1 URL(s) every 60s. Ctrl+C to stop.
 [2026-12-02 12:05:12] Watching 1 URL(s) every 60s. Ctrl+C to stop.
+[2026-12-02 12:10:09] Watching 1 URL(s) every 60s. Ctrl+C to stop.
+[2026-12-02 12:10:34] fetch error (1) https://patrilog.com/: The read operation timed out
